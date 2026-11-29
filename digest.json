@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-26",
+  "generated": "2026-11-29",
   "meta": {
     "feed": "superstonk",
     "title": "Superstonk Digest",
@@ -20,6 +20,175 @@
     "source_note": "from Reddit's hot threads"
   },
   "digests": [
+    {
+      "date": "2026-11-29",
+      "title": "Superstonk digest",
+      "intro_html": "<p>The sub spent the holiday weekend on a GameStop ad featuring the ShamWow pitchman, which drew more objection than praise, and on one-share overnight prints in GME and eBay. A text post flagged the NYSE and Nasdaq move to near-24-hour trading from 6 December. EDGAR shows nothing new from GameStop since the 25 November 8-K, and GameStop has still not dated its third-quarter results. No story qualified for Must know: there is no new filing or dated corporate event.</p>",
+      "sections": [
+        {
+          "heading": "Company news and filings",
+          "category": "news",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>GameStop has filed nothing since the 25 November 8-K, and has still not announced a date for its third-quarter results.</strong>",
+              "html": "<p><strong>GameStop has filed nothing since the 25 November 8-K, and has still not announced a date for its third-quarter results.</strong> EDGAR's filing list shows the 8-K (Item 8.01) filed 25 November as the latest filing, preceded by the NYSE's Form 25-NSE of 30 October. GameStop's investor news page loaded with an empty &quot;Latest News&quot; section. A web search found only third-party estimates of 7 December (Earnings Whispers) and 8 December (Days.to), and last year's date announcement, made on 28 November 2025.</p>",
+              "text": "GameStop has filed nothing since the 25 November 8-K, and has still not announced a date for its third-quarter results. EDGAR's filing list shows the 8-K (Item 8.01) filed 25 November as the latest filing, preceded by the NYSE's Form 25-NSE of 30 October. GameStop's investor news page loaded with an empty \"Latest News\" section. A web search found only third-party estimates of 7 December (Earnings Whispers) and 8 December (Days.to), and last year's date announcement, made on 28 November 2025. Verified against EDGAR's filing list for CIK 0001326380 on 2026-11-29, read through a fetch tool's summary · the results date is Unconfirmed",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against <a href=\"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001326380&amp;type=&amp;dateb=&amp;owner=include&amp;count=40\" target=\"_blank\" rel=\"noopener noreferrer\">EDGAR's filing list for CIK 0001326380</a> on 2026-11-29, read through a fetch tool's summary · the results date is <strong>Unconfirmed</strong></p>",
+              "updated": "2026-11-29",
+              "sources": [
+                "SEC filing"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>GameStop ran an ad featuring the ShamWow pitchman, and the most-upvoted replies objected to the choice.</strong>",
+              "html": "<p><strong>GameStop ran an ad featuring the ShamWow pitchman, and the most-upvoted replies objected to the choice.</strong> Two posts carried it: <a href=\"https://www.reddit.com/r/Superstonk/comments/1y6xuz8/\" target=\"_blank\" rel=\"noopener noreferrer\">&quot;GameStop Hires Shamwow Vince for New Ad&quot;</a> (1,110 points, 158 comments) and <a href=\"https://www.reddit.com/r/Superstonk/comments/1y6xdyx/\" target=\"_blank\" rel=\"noopener noreferrer\">&quot;GameStop on X: 'Use code SHAMWOW for 20% OFF!'&quot;</a> (846). Commenters say the ad promotes Power Packs. Top replies point to his past and a recent run for Congress, with lines such as &quot;Oh that's a terrible look&quot; (219 points). One, at 249, says the comments under the video &quot;has not gone over well&quot;. Another, at 71, notes the ad shows no Power Packs interface. In the second thread some replies liked it (&quot;Feels like the old school GameStop commercials&quot;, 18). A commenter there describes a promo that refunded a pull worth less than $100. A web search found no press coverage of the ad, and X was not checked.</p>",
+              "text": "GameStop ran an ad featuring the ShamWow pitchman, and the most-upvoted replies objected to the choice. Two posts carried it: \"GameStop Hires Shamwow Vince for New Ad\" (1,110 points, 158 comments) and \"GameStop on X: 'Use code SHAMWOW for 20% OFF!'\" (846). Commenters say the ad promotes Power Packs. Top replies point to his past and a recent run for Congress, with lines such as \"Oh that's a terrible look\" (219 points). One, at 249, says the comments under the video \"has not gone over well\". Another, at 71, notes the ad shows no Power Packs interface. In the second thread some replies liked it (\"Feels like the old school GameStop commercials\", 18). A commenter there describes a promo that refunded a pull worth less than $100. A web search found no press coverage of the ad, and X was not checked. Reported · two posts and their comments; the ad and the code are as posted, not checked on X or GameStop's site",
+              "status": "reported",
+              "status_html": "<p>Reported · two posts and their comments; the ad and the code are as posted, not checked on X or GameStop's site</p>",
+              "updated": null,
+              "sources": [
+                "r/Superstonk"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>A member could not find digital games or store credit on GameStop's site, and replies disagreed on why.</strong>",
+              "html": "<p><strong>A member could not find digital games or store credit on GameStop's site, and replies disagreed on why.</strong> <a href=\"https://www.reddit.com/r/Superstonk/comments/1y7a67d/\" target=\"_blank\" rel=\"noopener noreferrer\">The text post</a> (156 points) found no eShop, PlayStation or Xbox currency. Several replies report the same, including one who could not buy GTA VI digitally and one who no longer sees Steam gift cards. A store employee reportedly told one member &quot;it happens every now and then&quot;. Another reply points to gamestop.com/digital. GameStop has announced nothing about it, and the page was not checked.</p>",
+              "text": "A member could not find digital games or store credit on GameStop's site, and replies disagreed on why. The text post (156 points) found no eShop, PlayStation or Xbox currency. Several replies report the same, including one who could not buy GTA VI digitally and one who no longer sees Steam gift cards. A store employee reportedly told one member \"it happens every now and then\". Another reply points to gamestop.com/digital. GameStop has announced nothing about it, and the page was not checked. Single source · members' reports; GameStop's site was not checked",
+              "status": "single-source",
+              "status_html": "<p>Single source · members' reports; GameStop's site was not checked</p>",
+              "updated": null,
+              "sources": [
+                "r/Superstonk"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>A post says GTA VI sold out PS5 consoles in the US before Black Friday.</strong>",
+              "html": "<p><strong>A post says GTA VI sold out PS5 consoles in the US before Black Friday.</strong> <a href=\"https://www.reddit.com/r/Superstonk/comments/1y7cm9n/\" target=\"_blank\" rel=\"noopener noreferrer\">The post</a> (590 points) links a Push Square article and adds &quot;Sounds like GameStop is selling consoles like crazy right now.&quot; A reply at 62 says GameStop was &quot;smart for buying used console at a premium before the release&quot;. Another describes PS5s being out of stock at retail price at Walmart, Amazon and Sony. No GameStop sales figure was given, and the article was not read.</p>",
+              "text": "A post says GTA VI sold out PS5 consoles in the US before Black Friday. The post (590 points) links a Push Square article and adds \"Sounds like GameStop is selling consoles like crazy right now.\" A reply at 62 says GameStop was \"smart for buying used console at a premium before the release\". Another describes PS5s being out of stock at retail price at Walmart, Amazon and Sony. No GameStop sales figure was given, and the article was not read. Single source · from a linked article that was not read; no GameStop data",
+              "status": "single-source",
+              "status_html": "<p>Single source · from a linked article that was not read; no GameStop data</p>",
+              "updated": null,
+              "sources": [
+                "r/Superstonk"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Market-data claims",
+          "category": "data",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Two posts read one-share overnight prints as signals, and the top replies dismissed them.</strong>",
+              "html": "<p><strong>Two posts read one-share overnight prints as signals, and the top replies dismissed them.</strong> <a href=\"https://www.reddit.com/r/Superstonk/comments/1y6nlfq/\" target=\"_blank\" rel=\"noopener noreferrer\">&quot;There was a $30.69 Overnight 'Blip' in Apr 2025 too - then GME rose 29% over the next month..&quot;</a> (1,118 points) compares a $30.69 overnight print with one in April 2025. The author corrects his own chart in the comments (&quot;that peak is only about 1 month after&quot;), and calls the match &quot;Perhaps a coincidence&quot;. A reply says it came &quot;On a 1 volume&quot;. Under <a href=\"https://www.reddit.com/r/Superstonk/comments/1y6qj5h/\" target=\"_blank\" rel=\"noopener noreferrer\">&quot;Ebay hit $104 this morning&quot;</a> (799), the reply at 83 says &quot;It was 1 share at exactly the open of overnight market&quot;, and that the GME $30 print &quot;was one share as well&quot;. Another, at 101, describes &quot;paper thin trades&quot;.</p>",
+              "text": "Two posts read one-share overnight prints as signals, and the top replies dismissed them. \"There was a $30.69 Overnight 'Blip' in Apr 2025 too - then GME rose 29% over the next month..\" (1,118 points) compares a $30.69 overnight print with one in April 2025. The author corrects his own chart in the comments (\"that peak is only about 1 month after\"), and calls the match \"Perhaps a coincidence\". A reply says it came \"On a 1 volume\". Under \"Ebay hit $104 this morning\" (799), the reply at 83 says \"It was 1 share at exactly the open of overnight market\", and that the GME $30 print \"was one share as well\". Another, at 101, describes \"paper thin trades\". Single source · prices and volumes as posted; no exchange data checked",
+              "status": "single-source",
+              "status_html": "<p>Single source · prices and volumes as posted; no exchange data checked</p>",
+              "updated": null,
+              "sources": [
+                "r/Superstonk"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Community sentiment",
+          "category": "sentiment",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>The NYSE and Nasdaq plan for near-24-hour trading drew suspicion.</strong>",
+              "html": "<p><strong>The NYSE and Nasdaq plan for near-24-hour trading drew suspicion.</strong> <a href=\"https://www.reddit.com/r/Superstonk/comments/1y7zbgq/\" target=\"_blank\" rel=\"noopener noreferrer\">A text post at 499 points</a> quotes a Jones Day summary saying the overnight session would leave a one-hour pause from 8 to 9 p.m. ET and become effective on 6 December 2026, &quot;subject to regulatory approval&quot;. The top replies say the change is &quot;never good for us&quot; (149) and &quot;More time to crime!&quot; (126). A reply at 20 says the recent SEC locate exemption is &quot;a temporary allowance&quot; that &quot;doesn't make the slightest change&quot;. A web search found an NYSE Arca rule interpretation dated 10 November that applies &quot;effective December 6, 2026&quot;, and an October Harvard Law post saying several rules &quot;remain subject to SEC approval&quot;. No final SEC order was found.</p>",
+              "text": "The NYSE and Nasdaq plan for near-24-hour trading drew suspicion. A text post at 499 points quotes a Jones Day summary saying the overnight session would leave a one-hour pause from 8 to 9 p.m. ET and become effective on 6 December 2026, \"subject to regulatory approval\". The top replies say the change is \"never good for us\" (149) and \"More time to crime!\" (126). A reply at 20 says the recent SEC locate exemption is \"a temporary allowance\" that \"doesn't make the slightest change\". A web search found an NYSE Arca rule interpretation dated 10 November that applies \"effective December 6, 2026\", and an October Harvard Law post saying several rules \"remain subject to SEC approval\". No final SEC order was found. Reported · the 6 December date matches the NYSE Arca rule interpretation , seen only in search results; final approval is Unconfirmed",
+              "status": "reported",
+              "status_html": "<p>Reported · the 6 December date matches <a href=\"https://www.nyse.com/publicdocs/nyse/markets/nyse-arca/rule-interpretations/2026/Extended_Hours_Trading_(Arca_Equities)_(11.10.2026).pdf\" target=\"_blank\" rel=\"noopener noreferrer\">the NYSE Arca rule interpretation</a>, seen only in search results; final approval is <strong>Unconfirmed</strong></p>",
+              "updated": null,
+              "sources": [
+                "r/Superstonk",
+                "nyse.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>The run's top non-meme posts were hope rather than news.</strong>",
+              "html": "<p><strong>The run's top non-meme posts were hope rather than news.</strong> A Ryan Cohen repost (3,538 points) drew replies calling the image AI-generated. &quot;It's a start. Wait till that derivatives time bomb goes off&quot; (2,132) is about the failure of a small bank, United Fidelity Bank. A commenter quotes an article saying its nonaccrual loans rose &quot;from $16 million to $2.16 billion&quot;. Another calls any GME link a &quot;baseless assumption&quot;. The bank failure and figures were not checked against the FDIC. A &quot;maximum compression&quot; chart post (978) drew mostly cheering.</p>",
+              "text": "The run's top non-meme posts were hope rather than news. A Ryan Cohen repost (3,538 points) drew replies calling the image AI-generated. \"It's a start. Wait till that derivatives time bomb goes off\" (2,132) is about the failure of a small bank, United Fidelity Bank. A commenter quotes an article saying its nonaccrual loans rose \"from $16 million to $2.16 billion\". Another calls any GME link a \"baseless assumption\". The bank failure and figures were not checked against the FDIC. A \"maximum compression\" chart post (978) drew mostly cheering.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "The rest of hot is the daily directory, the January–February Open Forum, the closing-price bot, a max-pain chart, the reverse-repo and daily share-buy posts,…",
+              "html": "<p>The rest of hot is the daily directory, the January–February Open Forum, the closing-price bot, a max-pain chart, the reverse-repo and daily share-buy posts, day 997 of a member's questions to the DTCC on X, and memes.</p>",
+              "text": "The rest of hot is the daily directory, the January–February Open Forum, the closing-price bot, a max-pain chart, the reverse-repo and daily share-buy posts, day 997 of a member's questions to the DTCC on X, and memes.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Coverage check",
+          "category": "coverage",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Read:</strong> Superstonk, 23 posts, with twelve threads fetched.",
+              "html": "<p><strong>Read:</strong> Superstonk, 23 posts, with twelve threads fetched. <strong>Sources checked:</strong> GameStop's SEC filings on EDGAR, through a fetch tool's summary of the filing list, where the latest filing is the 25 November 8-K. GameStop's investor news page loaded with an empty &quot;Latest News&quot; section. A web search found no release announcing a third-quarter results date.</p>",
+              "text": "Read: Superstonk, 23 posts, with twelve threads fetched. Sources checked: GameStop's SEC filings on EDGAR, through a fetch tool's summary of the filing list, where the latest filing is the 25 November 8-K. GameStop's investor news page loaded with an empty \"Latest News\" section. A web search found no release announcing a third-quarter results date.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Announced, not discussed:</strong> none.",
+              "html": "<p><strong>Announced, not discussed:</strong> none. The only filing since the 2026-11-26 entry is the 25 November 8-K, covered there.</p>",
+              "text": "Announced, not discussed: none. The only filing since the 2026-11-26 entry is the 25 November 8-K, covered there. Verified against EDGAR's filing list",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against EDGAR's filing list</p>",
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Flagged terms set aside:</strong> &quot;shamwow&quot; is covered above under the GameStop ad.",
+              "html": "<p><strong>Flagged terms set aside:</strong> &quot;shamwow&quot; is covered above under the GameStop ad.</p>",
+              "text": "Flagged terms set aside: \"shamwow\" is covered above under the GameStop ad.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-11-26",
       "title": "Superstonk digest",
@@ -2974,11 +3143,11 @@
         },
         {
           "headline": "<strong>Members expect third-quarter fiscal 2026 results around 7 or 8 December, but GameStop has not announced a date.</strong>",
-          "html": "<p><strong>Members expect third-quarter fiscal 2026 results around 7 or 8 December, but GameStop has not announced a date.</strong> On 12 November two commenters gave &quot;around Dec 7th&quot; and &quot;Dec 8th or so?&quot;. As of that day, neither EDGAR nor GameStop's investor news page carries a release-date announcement. On 15 November a post titled &quot;T minus 24 days until q3 earnings&quot; counted down to a date GameStop still had not announced, and a web search found only third-party estimates. On 18 November there was still no announcement. Third-party sites gave 7 or 8 December, and last year's date announcement came on 28 November 2025. Replace the estimate with the filed date once GameStop announces one.\nOn 22 November a web search again found no announcement; EDGAR and the investor news page could not be read that run. The same was true on 26 November.</p>",
-          "text": "Members expect third-quarter fiscal 2026 results around 7 or 8 December, but GameStop has not announced a date. On 12 November two commenters gave \"around Dec 7th\" and \"Dec 8th or so?\". As of that day, neither EDGAR nor GameStop's investor news page carries a release-date announcement. On 15 November a post titled \"T minus 24 days until q3 earnings\" counted down to a date GameStop still had not announced, and a web search found only third-party estimates. On 18 November there was still no announcement. Third-party sites gave 7 or 8 December, and last year's date announcement came on 28 November 2025. Replace the estimate with the filed date once GameStop announces one. On 22 November a web search again found no announcement; EDGAR and the investor news page could not be read that run. The same was true on 26 November. Unconfirmed · checked EDGAR's filing list, GameStop's investor news page and a web search on 18 November; web search only on 22 and 26 November · 2026-11-26",
+          "html": "<p><strong>Members expect third-quarter fiscal 2026 results around 7 or 8 December, but GameStop has not announced a date.</strong> On 12 November two commenters gave &quot;around Dec 7th&quot; and &quot;Dec 8th or so?&quot;. As of that day, neither EDGAR nor GameStop's investor news page carries a release-date announcement. On 15 November a post titled &quot;T minus 24 days until q3 earnings&quot; counted down to a date GameStop still had not announced, and a web search found only third-party estimates. On 18 November there was still no announcement. Third-party sites gave 7 or 8 December, and last year's date announcement came on 28 November 2025. Replace the estimate with the filed date once GameStop announces one.\nOn 22 November a web search again found no announcement; EDGAR and the investor news page could not be read that run. The same was true on 26 November. On 29 November EDGAR showed nothing after the 25 November 8-K, the investor news page was empty, and third-party sites gave 7 December (Earnings Whispers) and 8 December (Days.to).</p>",
+          "text": "Members expect third-quarter fiscal 2026 results around 7 or 8 December, but GameStop has not announced a date. On 12 November two commenters gave \"around Dec 7th\" and \"Dec 8th or so?\". As of that day, neither EDGAR nor GameStop's investor news page carries a release-date announcement. On 15 November a post titled \"T minus 24 days until q3 earnings\" counted down to a date GameStop still had not announced, and a web search found only third-party estimates. On 18 November there was still no announcement. Third-party sites gave 7 or 8 December, and last year's date announcement came on 28 November 2025. Replace the estimate with the filed date once GameStop announces one. On 22 November a web search again found no announcement; EDGAR and the investor news page could not be read that run. The same was true on 26 November. On 29 November EDGAR showed nothing after the 25 November 8-K, the investor news page was empty, and third-party sites gave 7 December (Earnings Whispers) and 8 December (Days.to). Unconfirmed · checked EDGAR's filing list, GameStop's investor news page and a web search on 18 and 29 November; web search only on 22 and 26 November · 2026-11-29",
           "status": "unconfirmed",
-          "status_html": "<p><strong>Unconfirmed</strong> · checked EDGAR's filing list, GameStop's investor news page and a web search on 18 November; web search only on 22 and 26 November · 2026-11-26</p>",
-          "updated": "2026-11-26",
+          "status_html": "<p><strong>Unconfirmed</strong> · checked EDGAR's filing list, GameStop's investor news page and a web search on 18 and 29 November; web search only on 22 and 26 November · 2026-11-29</p>",
+          "updated": "2026-11-29",
           "sources": [],
           "due": null,
           "due_label": null
@@ -3005,11 +3174,11 @@
         },
         {
           "headline": "<strong>A Delaware court dismissed the shareholder suit over Ryan Cohen's option award and the authorised-share increase, and GameStop is paying a $3.5 million mootness fee.</strong>",
-          "html": "<p><strong>A Delaware court dismissed the shareholder suit over Ryan Cohen's option award and the authorised-share increase, and GameStop is paying a $3.5 million mootness fee.</strong> GameStop's 8-K (Item 8.01, date of report 24 November 2026) says the Court of Chancery approved a stipulation dismissing the claims on 24 November, with prejudice as to the named plaintiff only, and that the action closes once an affidavit confirming the disclosure is filed. The court &quot;did not review, and did not pass judgment on&quot; the fee, and GameStop admits no fault. The sub first headlined it as a &quot;settlement&quot;; its top replies corrected that.</p>",
-          "text": "A Delaware court dismissed the shareholder suit over Ryan Cohen's option award and the authorised-share increase, and GameStop is paying a $3.5 million mootness fee. GameStop's 8-K (Item 8.01, date of report 24 November 2026) says the Court of Chancery approved a stipulation dismissing the claims on 24 November, with prejudice as to the named plaintiff only, and that the action closes once an affidavit confirming the disclosure is filed. The court \"did not review, and did not pass judgment on\" the fee, and GameStop admits no fault. The sub first headlined it as a \"settlement\"; its top replies corrected that. Verified against the 8-K , read through a web-fetch tool · 2026-11-26",
+          "html": "<p><strong>A Delaware court dismissed the shareholder suit over Ryan Cohen's option award and the authorised-share increase, and GameStop is paying a $3.5 million mootness fee.</strong> GameStop's 8-K (Item 8.01, date of report 24 November 2026) says the Court of Chancery approved a stipulation dismissing the claims on 24 November, with prejudice as to the named plaintiff only, and that the action closes once an affidavit confirming the disclosure is filed. The court &quot;did not review, and did not pass judgment on&quot; the fee, and GameStop admits no fault. The sub first headlined it as a &quot;settlement&quot;; its top replies corrected that.\nEDGAR's filing list gives the 8-K a filing date of 25 November 2026.</p>",
+          "text": "A Delaware court dismissed the shareholder suit over Ryan Cohen's option award and the authorised-share increase, and GameStop is paying a $3.5 million mootness fee. GameStop's 8-K (Item 8.01, date of report 24 November 2026) says the Court of Chancery approved a stipulation dismissing the claims on 24 November, with prejudice as to the named plaintiff only, and that the action closes once an affidavit confirming the disclosure is filed. The court \"did not review, and did not pass judgment on\" the fee, and GameStop admits no fault. The sub first headlined it as a \"settlement\"; its top replies corrected that. EDGAR's filing list gives the 8-K a filing date of 25 November 2026. Verified against the 8-K , read through a web-fetch tool · 2026-11-29",
           "status": "verified",
-          "status_html": "<p><strong>Verified</strong> against <a href=\"https://www.sec.gov/Archives/edgar/data/0001326380/000132638026000071/gme-20261124.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the 8-K</a>, read through a web-fetch tool · 2026-11-26</p>",
-          "updated": "2026-11-26",
+          "status_html": "<p><strong>Verified</strong> against <a href=\"https://www.sec.gov/Archives/edgar/data/0001326380/000132638026000071/gme-20261124.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the 8-K</a>, read through a web-fetch tool · 2026-11-29</p>",
+          "updated": "2026-11-29",
           "sources": [
             "SEC filing"
           ],
@@ -3070,6 +3239,19 @@
           ],
           "due": "2026-12-04",
           "due_label": "SEC comment deadline"
+        },
+        {
+          "headline": "<strong>NYSE Arca and Nasdaq plan an overnight trading session from 6 December 2026.</strong>",
+          "html": "<p><strong>NYSE Arca and Nasdaq plan an overnight trading session from 6 December 2026.</strong> A 499-point post on 29 November quotes a Jones Day summary saying it would leave a one-hour pause, from 8 to 9 p.m. ET, and take effect on 6 December &quot;subject to regulatory approval&quot;. An NYSE Arca rule interpretation dated 10 November applies &quot;effective December 6, 2026&quot;. An October Harvard Law post says several rules &quot;remain subject to SEC approval&quot;. The sub reads the change as more room for manipulation.</p>",
+          "text": "NYSE Arca and Nasdaq plan an overnight trading session from 6 December 2026. A 499-point post on 29 November quotes a Jones Day summary saying it would leave a one-hour pause, from 8 to 9 p.m. ET, and take effect on 6 December \"subject to regulatory approval\". An NYSE Arca rule interpretation dated 10 November applies \"effective December 6, 2026\". An October Harvard Law post says several rules \"remain subject to SEC approval\". The sub reads the change as more room for manipulation. Reported · the date matches the NYSE Arca rule interpretation , seen in search results and not read; final SEC approval is Unconfirmed · 2026-11-29",
+          "status": "reported",
+          "status_html": "<p>Reported · the date matches <a href=\"https://www.nyse.com/publicdocs/nyse/markets/nyse-arca/rule-interpretations/2026/Extended_Hours_Trading_(Arca_Equities)_(11.10.2026).pdf\" target=\"_blank\" rel=\"noopener noreferrer\">the NYSE Arca rule interpretation</a>, seen in search results and not read; final SEC approval is <strong>Unconfirmed</strong> · 2026-11-29</p>",
+          "updated": "2026-11-29",
+          "sources": [
+            "nyse.com"
+          ],
+          "due": "2026-12-06",
+          "due_label": "overnight session \"effective December 6, 2026\", per NYSE Arca"
         },
         {
           "headline": "<strong>An SEC order is said to exempt broker-dealers from the short-sale locate requirement outside regular trading hours for one year.</strong>",
