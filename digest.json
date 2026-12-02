@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-12-02",
   "meta": {
     "feed": "superstonk",
     "title": "Superstonk Digest",
@@ -20,6 +20,166 @@
     "source_note": "from Reddit's hot threads"
   },
   "digests": [
+    {
+      "date": "2026-12-02",
+      "title": "Superstonk digest",
+      "intro_html": "<p>The sub marked Warren Buffett's death, which news outlets report Berkshire Hathaway confirmed on 1 December, and mocked an SEC order against Morgan Stanley that carried no fine. The one trading thread was a burst of March and January $35 call buying. GameStop has filed nothing since the 25 November 8-K and still has not dated its third-quarter results. No story qualified for Must know: there is no new filing or dated corporate event.</p>",
+      "sections": [
+        {
+          "heading": "Company news and filings",
+          "category": "news",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>GameStop has filed nothing since the 25 November 8-K, and has still not announced a date for its third-quarter results.</strong>",
+              "html": "<p><strong>GameStop has filed nothing since the 25 November 8-K, and has still not announced a date for its third-quarter results.</strong> EDGAR's filing list shows the 8-K (Item 8.01) filed 25 November as the only filing since 20 November. GameStop's investor news page loaded with an empty &quot;Latest News&quot; section. A web search found no announcement either. A one-line reply under a daily &quot;TODAY'S THE DAY&quot; post says &quot;T minus 6 !&quot; without saying to what.</p>",
+              "text": "GameStop has filed nothing since the 25 November 8-K, and has still not announced a date for its third-quarter results. EDGAR's filing list shows the 8-K (Item 8.01) filed 25 November as the only filing since 20 November. GameStop's investor news page loaded with an empty \"Latest News\" section. A web search found no announcement either. A one-line reply under a daily \"TODAY'S THE DAY\" post says \"T minus 6 !\" without saying to what. Verified against EDGAR's filing list for CIK 0001326380 on 2026-12-02, read through a fetch tool's summary · the results date is Unconfirmed",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against <a href=\"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001326380&amp;type=&amp;dateb=&amp;owner=include&amp;count=40\" target=\"_blank\" rel=\"noopener noreferrer\">EDGAR's filing list for CIK 0001326380</a> on 2026-12-02, read through a fetch tool's summary · the results date is <strong>Unconfirmed</strong></p>",
+              "updated": "2026-12-02",
+              "sources": [
+                "SEC filing"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>The SEC censured Morgan Stanley over security-based swap reporting and imposed no civil penalty, and the sub's replies were scornful.</strong>",
+              "html": "<p><strong>The SEC censured Morgan Stanley over security-based swap reporting and imposed no civil penalty, and the sub's replies were scornful.</strong> Two posts carried it: <a href=\"https://www.reddit.com/r/Superstonk/comments/1yahr07/\" target=\"_blank\" rel=\"noopener noreferrer\">&quot;👀💥&quot;</a> (1,561 points) and <a href=\"https://www.reddit.com/r/Superstonk/comments/1yai7m8/\" target=\"_blank\" rel=\"noopener noreferrer\">&quot;SEC Charges Morgan Stanley Entities with Security Based Swap Reporting Violations - Ain't that a humdinger.&quot;</a> (653). The SEC's release of 1 December says Morgan Stanley &quot;failed to establish, maintain, and enforce policies and procedures&quot; for Regulation SBSR reporting &quot;from November 2021 through June 2024&quot;, and that &quot;Without admitting the SEC's findings, Morgan Stanley consented to a cease-and-desist order and a censure.&quot; Its subtitle reads &quot;No civil penalty imposed in recognition of firms' cooperation and remediation&quot;. The top replies quote that line (309 points) and mock the no-admission settlement (746). One, at 56, links the 2021–2024 window to GME's May 2024 run to &quot;64.83&quot;; that is the commenter's inference, and the release does not mention GameStop.</p>",
+              "text": "The SEC censured Morgan Stanley over security-based swap reporting and imposed no civil penalty, and the sub's replies were scornful. Two posts carried it: \"👀💥\" (1,561 points) and \"SEC Charges Morgan Stanley Entities with Security Based Swap Reporting Violations - Ain't that a humdinger.\" (653). The SEC's release of 1 December says Morgan Stanley \"failed to establish, maintain, and enforce policies and procedures\" for Regulation SBSR reporting \"from November 2021 through June 2024\", and that \"Without admitting the SEC's findings, Morgan Stanley consented to a cease-and-desist order and a censure.\" Its subtitle reads \"No civil penalty imposed in recognition of firms' cooperation and remediation\". The top replies quote that line (309 points) and mock the no-admission settlement (746). One, at 56, links the 2021–2024 window to GME's May 2024 run to \"64.83\"; that is the commenter's inference, and the release does not mention GameStop. Verified against SEC press release 2026-119 , read through a fetch tool's summary; the order itself ( 34-107024 ) was not read",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against <a href=\"https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations\" target=\"_blank\" rel=\"noopener noreferrer\">SEC press release 2026-119</a>, read through a fetch tool's summary; the order itself (<a href=\"https://www.sec.gov/files/litigation/admin/2026/34-107024.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">34-107024</a>) was not read</p>",
+              "updated": null,
+              "sources": [
+                "r/Superstonk",
+                "SEC filing"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Market-data claims",
+          "category": "data",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>A 1,930-point post says over 6,000 GME March $35 calls traded, and commenters put the day's total far higher.</strong>",
+              "html": "<p><strong>A 1,930-point post says over 6,000 GME March $35 calls traded, and commenters put the day's total far higher.</strong> <a href=\"https://www.reddit.com/r/Superstonk/comments/1ya57df/\" target=\"_blank\" rel=\"noopener noreferrer\">The post</a> is a screenshot. A reply at 203 claims &quot;14.5k contracts at the 35c as of now! $1.35M worth of premium&quot;, later edited to &quot;20k oi this morning&quot;. Another, at 30, reports &quot;12.6K vol for Jan, 20.4K vol for March&quot; at the $35 strike, noting some March trades went &quot;at the bid&quot;. A reply at 77 says the contracts sit near 20 delta, &quot;where you'll see people start hedging&quot;. Others tied March to &quot;Mario (MAR10) day&quot;, and one answered &quot;The evermoving goalposts&quot;.</p>",
+              "text": "A 1,930-point post says over 6,000 GME March $35 calls traded, and commenters put the day's total far higher. The post is a screenshot. A reply at 203 claims \"14.5k contracts at the 35c as of now! $1.35M worth of premium\", later edited to \"20k oi this morning\". Another, at 30, reports \"12.6K vol for Jan, 20.4K vol for March\" at the $35 strike, noting some March trades went \"at the bid\". A reply at 77 says the contracts sit near 20 delta, \"where you'll see people start hedging\". Others tied March to \"Mario (MAR10) day\", and one answered \"The evermoving goalposts\". Single source · volumes, open interest and premium are as posted; no options data checked",
+              "status": "single-source",
+              "status_html": "<p>Single source · volumes, open interest and premium are as posted; no options data checked</p>",
+              "updated": null,
+              "sources": [
+                "r/Superstonk"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>A one-minute candle near the close drew a &quot;WTF was that?&quot; post, and replies split between manipulation and algorithm theories.</strong>",
+              "html": "<p><strong>A one-minute candle near the close drew a &quot;WTF was that?&quot; post, and replies split between manipulation and algorithm theories.</strong> <a href=\"https://www.reddit.com/r/Superstonk/comments/1yad975/\" target=\"_blank\" rel=\"noopener noreferrer\">The post</a> (462 points) shows the candle. One reply says it came on the day's highest-volume bar, and another thinks the prints &quot;traded outside of NBBO&quot;. The top reply, at 302, is a joke about Citadel.</p>",
+              "text": "A one-minute candle near the close drew a \"WTF was that?\" post, and replies split between manipulation and algorithm theories. The post (462 points) shows the candle. One reply says it came on the day's highest-volume bar, and another thinks the prints \"traded outside of NBBO\". The top reply, at 302, is a joke about Citadel. Single source · a screenshot and replies; no exchange data checked",
+              "status": "single-source",
+              "status_html": "<p>Single source · a screenshot and replies; no exchange data checked</p>",
+              "updated": null,
+              "sources": [
+                "r/Superstonk"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Community sentiment",
+          "category": "sentiment",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Warren Buffett's death took three hot slots, and the sub cast Ryan Cohen as his heir.</strong>",
+              "html": "<p><strong>Warren Buffett's death took three hot slots, and the sub cast Ryan Cohen as his heir.</strong> <a href=\"https://www.reddit.com/r/Superstonk/comments/1yaie2b/\" target=\"_blank\" rel=\"noopener noreferrer\">&quot;Warren buffet dies... rc got some shoes to fill&quot;</a> (1,081 points), <a href=\"https://www.reddit.com/r/Superstonk/comments/1yaj0cn/\" target=\"_blank\" rel=\"noopener noreferrer\">&quot;RIP Goat, Master, Legend!&quot;</a> (771) and a &quot;No thumb war&quot; post (242) were tributes. The top reply, at 306, says Buffett &quot;had more integrity than the rest of Wall Street&quot; and points to &quot;a CEO and value investor&quot; to carry it on. A reply at 22 asks whether Cohen will be &quot;the Buffett of our generation&quot; or &quot;a cautionary tale for retail&quot;. ABC News, CBC and Yahoo Finance report that he died at 96 and that Berkshire Hathaway announced it, placing the death on Tuesday, 1 December. An unsourced comment tying it to a &quot;$99 billion&quot; Fed repo injection was challenged by another reply, which says the reverse-repo figures have sat near $0.30–0.35 billion for weeks.</p>",
+              "text": "Warren Buffett's death took three hot slots, and the sub cast Ryan Cohen as his heir. \"Warren buffet dies... rc got some shoes to fill\" (1,081 points), \"RIP Goat, Master, Legend!\" (771) and a \"No thumb war\" post (242) were tributes. The top reply, at 306, says Buffett \"had more integrity than the rest of Wall Street\" and points to \"a CEO and value investor\" to carry it on. A reply at 22 asks whether Cohen will be \"the Buffett of our generation\" or \"a cautionary tale for retail\". ABC News, CBC and Yahoo Finance report that he died at 96 and that Berkshire Hathaway announced it, placing the death on Tuesday, 1 December. An unsourced comment tying it to a \"$99 billion\" Fed repo injection was challenged by another reply, which says the reverse-repo figures have sat near $0.30–0.35 billion for weeks. Reported · the death is from ABC News and CBC in search results; Berkshire's own statement was not read",
+              "status": "reported",
+              "status_html": "<p>Reported · the death is from <a href=\"https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758\" target=\"_blank\" rel=\"noopener noreferrer\">ABC News</a> and <a href=\"https://www.cbc.ca/news/world/warren-buffet-dead-9.7444093\" target=\"_blank\" rel=\"noopener noreferrer\">CBC</a> in search results; Berkshire's own statement was not read</p>",
+              "updated": null,
+              "sources": [
+                "r/Superstonk",
+                "abcnews.com",
+                "cbc.ca"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>The run's top post, at 1,847 points, says Roaring Kitty's recent cat Mario image comes from a Super Mario 3D World trailer.</strong>",
+              "html": "<p><strong>The run's top post, at 1,847 points, says Roaring Kitty's recent cat Mario image comes from a Super Mario 3D World trailer.</strong> <a href=\"https://www.reddit.com/r/Superstonk/comments/1yaai3i/\" target=\"_blank\" rel=\"noopener noreferrer\">The text post</a> matches the image to the trailer's thumbnail and its &quot;COURSE CLEAR&quot; scene. Its most-upvoted replies are about the mood rather than the image: &quot;It's pretty remarkable how quiet things have been since his post&quot; (928) and &quot;I think a lot of people, myself included, are all hyped out&quot; (959). Another, at 155, calls the sub &quot;DEAD the last few days&quot;. A web search found only a Coinpedia report of the image, dated around 19–20 November.</p>",
+              "text": "The run's top post, at 1,847 points, says Roaring Kitty's recent cat Mario image comes from a Super Mario 3D World trailer. The text post matches the image to the trailer's thumbnail and its \"COURSE CLEAR\" scene. Its most-upvoted replies are about the mood rather than the image: \"It's pretty remarkable how quiet things have been since his post\" (928) and \"I think a lot of people, myself included, are all hyped out\" (959). Another, at 155, calls the sub \"DEAD the last few days\". A web search found only a Coinpedia report of the image, dated around 19–20 November. Single source · the image's origin is the poster's; Gill's post on X was not checked",
+              "status": "single-source",
+              "status_html": "<p>Single source · the image's origin is the poster's; Gill's post on X was not checked</p>",
+              "updated": null,
+              "sources": [
+                "r/Superstonk"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "A text post at 574 points notes the yen above 160 and the US 10-year yield above 5%, as posted and not checked.",
+              "html": "<p>A text post at 574 points notes the yen above 160 and the US 10-year yield above 5%, as posted and not checked. The rest of hot is the daily directory, the January–February Open Forum, the closing-price bot, day 1,000 of a member's questions to the DTCC on X, a max-pain chart, the reverse-repo and daily share-buy posts, a German-market morning post and memes.</p>",
+              "text": "A text post at 574 points notes the yen above 160 and the US 10-year yield above 5%, as posted and not checked. The rest of hot is the daily directory, the January–February Open Forum, the closing-price bot, day 1,000 of a member's questions to the DTCC on X, a max-pain chart, the reverse-repo and daily share-buy posts, a German-market morning post and memes.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Coverage check",
+          "category": "coverage",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Read:</strong> Superstonk, 24 posts, with eleven threads fetched.",
+              "html": "<p><strong>Read:</strong> Superstonk, 24 posts, with eleven threads fetched. <strong>Sources checked:</strong> GameStop's SEC filings on EDGAR, through a fetch tool's summary of the filing list, where the latest filing is the 25 November 8-K; a direct <code>curl</code> to EDGAR needed approval the unattended run does not have. GameStop's investor news page loaded with an empty &quot;Latest News&quot; section. A web search found no release announcing a third-quarter results date.</p>",
+              "text": "Read: Superstonk, 24 posts, with eleven threads fetched. Sources checked: GameStop's SEC filings on EDGAR, through a fetch tool's summary of the filing list, where the latest filing is the 25 November 8-K; a direct curl to EDGAR needed approval the unattended run does not have. GameStop's investor news page loaded with an empty \"Latest News\" section. A web search found no release announcing a third-quarter results date.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Announced, not discussed:</strong> none.",
+              "html": "<p><strong>Announced, not discussed:</strong> none. GameStop has filed nothing since the 25 November 8-K, covered in the 2026-11-26 entry.</p>",
+              "text": "Announced, not discussed: none. GameStop has filed nothing since the 25 November 8-K, covered in the 2026-11-26 entry. Verified against EDGAR's filing list",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against EDGAR's filing list</p>",
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Flagged terms set aside:</strong> none were flagged by the scan.",
+              "html": "<p><strong>Flagged terms set aside:</strong> none were flagged by the scan.</p>",
+              "text": "Flagged terms set aside: none were flagged by the scan.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-11-29",
       "title": "Superstonk digest",
@@ -3143,11 +3303,11 @@
         },
         {
           "headline": "<strong>Members expect third-quarter fiscal 2026 results around 7 or 8 December, but GameStop has not announced a date.</strong>",
-          "html": "<p><strong>Members expect third-quarter fiscal 2026 results around 7 or 8 December, but GameStop has not announced a date.</strong> On 12 November two commenters gave &quot;around Dec 7th&quot; and &quot;Dec 8th or so?&quot;. As of that day, neither EDGAR nor GameStop's investor news page carries a release-date announcement. On 15 November a post titled &quot;T minus 24 days until q3 earnings&quot; counted down to a date GameStop still had not announced, and a web search found only third-party estimates. On 18 November there was still no announcement. Third-party sites gave 7 or 8 December, and last year's date announcement came on 28 November 2025. Replace the estimate with the filed date once GameStop announces one.\nOn 22 November a web search again found no announcement; EDGAR and the investor news page could not be read that run. The same was true on 26 November. On 29 November EDGAR showed nothing after the 25 November 8-K, the investor news page was empty, and third-party sites gave 7 December (Earnings Whispers) and 8 December (Days.to).</p>",
-          "text": "Members expect third-quarter fiscal 2026 results around 7 or 8 December, but GameStop has not announced a date. On 12 November two commenters gave \"around Dec 7th\" and \"Dec 8th or so?\". As of that day, neither EDGAR nor GameStop's investor news page carries a release-date announcement. On 15 November a post titled \"T minus 24 days until q3 earnings\" counted down to a date GameStop still had not announced, and a web search found only third-party estimates. On 18 November there was still no announcement. Third-party sites gave 7 or 8 December, and last year's date announcement came on 28 November 2025. Replace the estimate with the filed date once GameStop announces one. On 22 November a web search again found no announcement; EDGAR and the investor news page could not be read that run. The same was true on 26 November. On 29 November EDGAR showed nothing after the 25 November 8-K, the investor news page was empty, and third-party sites gave 7 December (Earnings Whispers) and 8 December (Days.to). Unconfirmed · checked EDGAR's filing list, GameStop's investor news page and a web search on 18 and 29 November; web search only on 22 and 26 November · 2026-11-29",
+          "html": "<p><strong>Members expect third-quarter fiscal 2026 results around 7 or 8 December, but GameStop has not announced a date.</strong> On 12 November two commenters gave &quot;around Dec 7th&quot; and &quot;Dec 8th or so?&quot;. As of that day, neither EDGAR nor GameStop's investor news page carries a release-date announcement. On 15 November a post titled &quot;T minus 24 days until q3 earnings&quot; counted down to a date GameStop still had not announced, and a web search found only third-party estimates. On 18 November there was still no announcement. Third-party sites gave 7 or 8 December, and last year's date announcement came on 28 November 2025. Replace the estimate with the filed date once GameStop announces one.\nOn 22 November a web search again found no announcement; EDGAR and the investor news page could not be read that run. The same was true on 26 November. On 29 November EDGAR showed nothing after the 25 November 8-K, the investor news page was empty, and third-party sites gave 7 December (Earnings Whispers) and 8 December (Days.to). On 2 December EDGAR still showed nothing after the 25 November 8-K, the investor news page was still empty, and a web search found no announcement.</p>",
+          "text": "Members expect third-quarter fiscal 2026 results around 7 or 8 December, but GameStop has not announced a date. On 12 November two commenters gave \"around Dec 7th\" and \"Dec 8th or so?\". As of that day, neither EDGAR nor GameStop's investor news page carries a release-date announcement. On 15 November a post titled \"T minus 24 days until q3 earnings\" counted down to a date GameStop still had not announced, and a web search found only third-party estimates. On 18 November there was still no announcement. Third-party sites gave 7 or 8 December, and last year's date announcement came on 28 November 2025. Replace the estimate with the filed date once GameStop announces one. On 22 November a web search again found no announcement; EDGAR and the investor news page could not be read that run. The same was true on 26 November. On 29 November EDGAR showed nothing after the 25 November 8-K, the investor news page was empty, and third-party sites gave 7 December (Earnings Whispers) and 8 December (Days.to). On 2 December EDGAR still showed nothing after the 25 November 8-K, the investor news page was still empty, and a web search found no announcement. Unconfirmed · checked EDGAR's filing list, GameStop's investor news page and a web search on 18 and 29 November and 2 December; web search only on 22 and 26 November · 2026-12-02",
           "status": "unconfirmed",
-          "status_html": "<p><strong>Unconfirmed</strong> · checked EDGAR's filing list, GameStop's investor news page and a web search on 18 and 29 November; web search only on 22 and 26 November · 2026-11-29</p>",
-          "updated": "2026-11-29",
+          "status_html": "<p><strong>Unconfirmed</strong> · checked EDGAR's filing list, GameStop's investor news page and a web search on 18 and 29 November and 2 December; web search only on 22 and 26 November · 2026-12-02</p>",
+          "updated": "2026-12-02",
           "sources": [],
           "due": null,
           "due_label": null
