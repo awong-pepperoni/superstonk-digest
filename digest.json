@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02",
+  "generated": "2026-12-05",
   "meta": {
     "feed": "superstonk",
     "title": "Superstonk Digest",
@@ -20,6 +20,159 @@
     "source_note": "from Reddit's hot threads"
   },
   "digests": [
+    {
+      "date": "2026-12-05",
+      "title": "Superstonk digest",
+      "intro_html": "<p>Two things changed this run. GameStop dated its third-quarter results for Tuesday, 8 December, and the GameStop–eBay feud flared again: by a Bloomberg account quoted on the sub, eBay pulled GameStop's auction of the Game Informer vault after bids reached $100 million, and GameStop filed Ryan Cohen's posts about it with the SEC as communications about its proposed eBay acquisition. The rest of hot was nostalgia, memes and a falling crypto market.</p>",
+      "sections": [
+        {
+          "heading": "Must know",
+          "category": "mustknow",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>GameStop will report third-quarter fiscal 2026 results on Tuesday, 8 December 2026.</strong>",
+              "html": "<p><strong>GameStop will report third-quarter fiscal 2026 results on Tuesday, 8 December 2026.</strong> It announced the date on 4 December, four days ahead, after weeks in which the sub counted down to an estimated date.</p>\n<ul>\n<li><strong>Why it matters:</strong> this is the first dated corporate event since the warrants expired on 30 October, and the sub expects the quarter to show its eBay stake and console sales.</li>\n<li><strong>What to watch:</strong> the results release on 8 December, and the 10-Q that normally follows it. The release gives no time of day and does not mention a conference call.</li>\n<li><strong>Numbers:</strong> as filed, the date is &quot;Tuesday, December 8, 2026&quot;; as posted, the announcement thread reached 2,309 points, and a reply at 105 calls it &quot;the shortest time between announcement and earnings release date they've done&quot;, not counting an earlier surprise early release.</li>\n<li><strong>Caveats:</strong> a reply at 329 notes that GTA VI sales fall in the fourth quarter, not this one. Replies expecting higher console revenue (155) or &quot;eBay gains&quot; (96) are members' expectations, not company guidance.</li>\n<li><strong>Read next:</strong> <a href=\"https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Announces-Release-Date-for-Third-Quarter-Fiscal-2026-Results/default.aspx\" target=\"_blank\" rel=\"noopener noreferrer\">GameStop's release</a>, and <a href=\"https://www.reddit.com/r/Superstonk/comments/1ycqyme/\" target=\"_blank\" rel=\"noopener noreferrer\">the sub's thread</a></li>\n</ul>",
+              "text": "GameStop will report third-quarter fiscal 2026 results on Tuesday, 8 December 2026. It announced the date on 4 December, four days ahead, after weeks in which the sub counted down to an estimated date. Why it matters: this is the first dated corporate event since the warrants expired on 30 October, and the sub expects the quarter to show its eBay stake and console sales. What to watch: the results release on 8 December, and the 10-Q that normally follows it. The release gives no time of day and does not mention a conference call. Numbers: as filed, the date is \"Tuesday, December 8, 2026\"; as posted, the announcement thread reached 2,309 points, and a reply at 105 calls it \"the shortest time between announcement and earnings release date they've done\", not counting an earlier surprise early release. Caveats: a reply at 329 notes that GTA VI sales fall in the fourth quarter, not this one. Replies expecting higher console revenue (155) or \"eBay gains\" (96) are members' expectations, not company guidance. Read next: GameStop's release , and the sub's thread Verified against GameStop's investor relations release of 4 December 2026, read through a fetch tool",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against GameStop's investor relations release of 4 December 2026, read through a fetch tool</p>",
+              "updated": null,
+              "sources": [
+                "investor.gamestop.com",
+                "r/Superstonk"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>GameStop filed Ryan Cohen's posts about the halted Game Informer vault auction with the SEC as communications about its eBay bid, on 3 and 4 December.</strong>",
+              "html": "<p><strong>GameStop filed Ryan Cohen's posts about the halted Game Informer vault auction with the SEC as communications about its eBay bid, on 3 and 4 December.</strong> The run's top post, at 3,151 points, reports that eBay is removing GameStop's auction of the vault, citing a &quot;policy violation&quot;, after bids reached $100 million.</p>\n<ul>\n<li><strong>Why it matters:</strong> the filings show GameStop still treats its May proposal to buy eBay as live. Each is a Form 425 and is also deemed filed under Rule 14a-12, the rule for communications before a proxy solicitation. A top-level comment notes that this &quot;does NOT confirm that a proxy battle is imminent&quot;.</li>\n<li><strong>What to watch:</strong> further Form 425s, and the filings a commenter lists as the next steps if GameStop escalates: a Schedule TO (tender offer), a Form S-4, contested proxy materials (PREN14A, DEFC14A), or an 8-K. None has been filed.</li>\n<li><strong>Numbers:</strong> as filed, GameStop &quot;directly beneficially owns 43,390,383 shares of common stock of eBay&quot;, and the non-binding proposal of 3 May was &quot;$125 per share&quot;. As quoted by a commenter from what the thread presents as a Bloomberg story, the auction of 14,000 items started at $1, drew 365 bids in about four hours, and eBay said it offered GameStop its high-value auction processes, which GameStop declined.</li>\n<li><strong>Caveats:</strong> the 4 December 425 attaches the posts as images, which the fetch tool could not read, so the &quot;$100 million bidding limit&quot; wording is the sub's account of them. The Bloomberg text is a commenter's paste, and two web searches found coverage only of Cohen's May eBay auction and suspension, not this one. A commenter notes the December filings carry filer-agent prefix 0000921895, which they attribute to Olshan Frome Wolosky, the firm behind Cohen's 2021 board fight, where the May–July filings used Donnelley's 0001193125; the commenter adds &quot;It isn't proof of a fight&quot;. The prefixes match EDGAR; the firm names were not checked.</li>\n<li><strong>Read next:</strong> <a href=\"https://www.sec.gov/Archives/edgar/data/1326380/000092189526003311/form42513177019_12042026.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the 4 December Form 425</a>; the sub's threads are on <a href=\"https://www.reddit.com/r/Superstonk/comments/1ycyrrx/\" target=\"_blank\" rel=\"noopener noreferrer\">the removal</a> and <a href=\"https://www.reddit.com/r/Superstonk/comments/1yczvc0/\" target=\"_blank\" rel=\"noopener noreferrer\">the filings</a></li>\n</ul>",
+              "text": "GameStop filed Ryan Cohen's posts about the halted Game Informer vault auction with the SEC as communications about its eBay bid, on 3 and 4 December. The run's top post, at 3,151 points, reports that eBay is removing GameStop's auction of the vault, citing a \"policy violation\", after bids reached $100 million. Why it matters: the filings show GameStop still treats its May proposal to buy eBay as live. Each is a Form 425 and is also deemed filed under Rule 14a-12, the rule for communications before a proxy solicitation. A top-level comment notes that this \"does NOT confirm that a proxy battle is imminent\". What to watch: further Form 425s, and the filings a commenter lists as the next steps if GameStop escalates: a Schedule TO (tender offer), a Form S-4, contested proxy materials (PREN14A, DEFC14A), or an 8-K. None has been filed. Numbers: as filed, GameStop \"directly beneficially owns 43,390,383 shares of common stock of eBay\", and the non-binding proposal of 3 May was \"$125 per share\". As quoted by a commenter from what the thread presents as a Bloomberg story, the auction of 14,000 items started at $1, drew 365 bids in about four hours, and eBay said it offered GameStop its high-value auction processes, which GameStop declined. Caveats: the 4 December 425 attaches the posts as images, which the fetch tool could not read, so the \"$100 million bidding limit\" wording is the sub's account of them. The Bloomberg text is a commenter's paste, and two web searches found coverage only of Cohen's May eBay auction and suspension, not this one. A commenter notes the December filings carry filer-agent prefix 0000921895, which they attribute to Olshan Frome Wolosky, the firm behind Cohen's 2021 board fight, where the May–July filings used Donnelley's 0001193125; the commenter adds \"It isn't proof of a fight\". The prefixes match EDGAR; the firm names were not checked. Read next: the 4 December Form 425 ; the sub's threads are on the removal and the filings Verified for the two filings, the share count and the $125 proposal, against EDGAR; the auction removal and bid figures are Reported, from a commenter's paste of a Bloomberg story that was not read",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> for the two filings, the share count and the $125 proposal, against EDGAR; the auction removal and bid figures are Reported, from a commenter's paste of a Bloomberg story that was not read</p>",
+              "updated": null,
+              "sources": [
+                "SEC filing",
+                "r/Superstonk"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Company news and filings",
+          "category": "news",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>A walkthrough of the Game Informer vault drew praise for the collection and a split over selling it.</strong>",
+              "html": "<p><strong>A walkthrough of the Game Informer vault drew praise for the collection and a split over selling it.</strong> <a href=\"https://www.reddit.com/r/Superstonk/comments/1ycnjnr/\" target=\"_blank\" rel=\"noopener noreferrer\">The video post</a> (1,049 points) links the eBay listing. A reply at 120 lists &quot;13k video games, boxed original consoles, unreleased games, unreleased consoles, and every issue of a magazine&quot;, and another at 155 says it &quot;makes such a stong point why games should remain physical&quot;. Others reply that &quot;Real price discovery is not occurring right now&quot; and that a buyer at that price would look after it. One commenter speculates, without evidence, that Cohen may be the one bidding.</p>",
+              "text": "A walkthrough of the Game Informer vault drew praise for the collection and a split over selling it. The video post (1,049 points) links the eBay listing. A reply at 120 lists \"13k video games, boxed original consoles, unreleased games, unreleased consoles, and every issue of a magazine\", and another at 155 says it \"makes such a stong point why games should remain physical\". Others reply that \"Real price discovery is not occurring right now\" and that a buyer at that price would look after it. One commenter speculates, without evidence, that Cohen may be the one bidding. Single source · contents are as posted; the listing was not checked",
+              "status": "single-source",
+              "status_html": "<p>Single source · contents are as posted; the listing was not checked</p>",
+              "updated": null,
+              "sources": [
+                "r/Superstonk"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Market-data claims",
+          "category": "data",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>A gallery post asks how GME traded below its quoted price, and replies split between a thin seller and shorts.</strong>",
+              "html": "<p><strong>A gallery post asks how GME traded below its quoted price, and replies split between a thin seller and shorts.</strong> <a href=\"https://www.reddit.com/r/Superstonk/comments/1ycxa9p/\" target=\"_blank\" rel=\"noopener noreferrer\">The post</a> (191 points) shows a sharp one-minute dip. One reply says a limit order at $24.80 filled, and another calls it the &quot;Largest 1min candle since the cat tweet&quot;. One commenter says the tick chart shows &quot;shorts slammed the price down with low volume&quot;; another says someone was simply &quot;willing to sell a batch at that price&quot;.</p>",
+              "text": "A gallery post asks how GME traded below its quoted price, and replies split between a thin seller and shorts. The post (191 points) shows a sharp one-minute dip. One reply says a limit order at $24.80 filled, and another calls it the \"Largest 1min candle since the cat tweet\". One commenter says the tick chart shows \"shorts slammed the price down with low volume\"; another says someone was simply \"willing to sell a batch at that price\". Single source · prices as posted; no exchange data checked",
+              "status": "single-source",
+              "status_html": "<p>Single source · prices as posted; no exchange data checked</p>",
+              "updated": null,
+              "sources": [
+                "r/Superstonk"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Community sentiment",
+          "category": "sentiment",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>A falling crypto market revived the argument over GameStop's bitcoin holding, and the top replies defended Cohen.</strong>",
+              "html": "<p><strong>A falling crypto market revived the argument over GameStop's bitcoin holding, and the top replies defended Cohen.</strong> Under <a href=\"https://www.reddit.com/r/Superstonk/comments/1yd49qh/\" target=\"_blank\" rel=\"noopener noreferrer\">&quot;Crypto tanking&quot;</a> (488 points), the top reply, at 146, says Cohen called it &quot;a small hedge against inflation&quot; and is &quot;now selling covered calls&quot; on it; others answer &quot;Hindsight is 20/20&quot;. The covered-call claim was not checked against any filing.</p>",
+              "text": "A falling crypto market revived the argument over GameStop's bitcoin holding, and the top replies defended Cohen. Under \"Crypto tanking\" (488 points), the top reply, at 146, says Cohen called it \"a small hedge against inflation\" and is \"now selling covered calls\" on it; others answer \"Hindsight is 20/20\". The covered-call claim was not checked against any filing.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [
+                "r/Superstonk"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "The rest of hot is the daily directory, the January–February Open Forum (which again asks members to stop posting about DFV&#x27;s brother), two closing-price bot…",
+              "html": "<p>The rest of hot is the daily directory, the January–February Open Forum (which again asks members to stop posting about DFV's brother), two closing-price bots, nostalgia galleries ahead of earnings, a request for physical share certificates, a DRS meme, the max-pain and daily share-buy posts, and memes.</p>",
+              "text": "The rest of hot is the daily directory, the January–February Open Forum (which again asks members to stop posting about DFV's brother), two closing-price bots, nostalgia galleries ahead of earnings, a request for physical share certificates, a DRS meme, the max-pain and daily share-buy posts, and memes.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Coverage check",
+          "category": "coverage",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Read:</strong> Superstonk, 24 posts, with nine threads fetched.",
+              "html": "<p><strong>Read:</strong> Superstonk, 24 posts, with nine threads fetched. <strong>Sources checked:</strong> GameStop's SEC filings on EDGAR, through a fetch tool's summary of the filing list: since the 25 November 8-K, GameStop filed Form 425s on 3 and 4 December. The 4 December 425 was read; its attached posts are images and were not read. The 3 December 425 was not read. GameStop's investor news page carried the 4 December results-date release. EDGAR was fetched without the digest-bot User-Agent, because the fetch tool cannot set headers.</p>",
+              "text": "Read: Superstonk, 24 posts, with nine threads fetched. Sources checked: GameStop's SEC filings on EDGAR, through a fetch tool's summary of the filing list: since the 25 November 8-K, GameStop filed Form 425s on 3 and 4 December. The 4 December 425 was read; its attached posts are images and were not read. The 3 December 425 was not read. GameStop's investor news page carried the 4 December results-date release. EDGAR was fetched without the digest-bot User-Agent, because the fetch tool cannot set headers.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Announced, not discussed:</strong> none.",
+              "html": "<p><strong>Announced, not discussed:</strong> none. Both 425s and the results date were discussed and are covered above.</p>",
+              "text": "Announced, not discussed: none. Both 425s and the results date were discussed and are covered above. Verified against EDGAR's filing list and GameStop's investor news page",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against EDGAR's filing list and GameStop's investor news page</p>",
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Flagged terms set aside:</strong> none were flagged by the scan.",
+              "html": "<p><strong>Flagged terms set aside:</strong> none were flagged by the scan.</p>",
+              "text": "Flagged terms set aside: none were flagged by the scan.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "title": "Superstonk digest",
@@ -3289,6 +3442,19 @@
       "lead_html": null,
       "items": [
         {
+          "headline": "<strong>GameStop will report third-quarter fiscal 2026 results on Tuesday, 8 December 2026.</strong>",
+          "html": "<p><strong>GameStop will report third-quarter fiscal 2026 results on Tuesday, 8 December 2026.</strong> It announced the date on 4 December: &quot;today announced that it will report third quarter fiscal 2026 results on Tuesday, December 8, 2026.&quot; The release gives no time and mentions no conference call. Members had estimated 7 or 8 December since 12 November. Once the results are out, record what they say about the eBay stake, and delete this entry after that.</p>",
+          "text": "GameStop will report third-quarter fiscal 2026 results on Tuesday, 8 December 2026. It announced the date on 4 December: \"today announced that it will report third quarter fiscal 2026 results on Tuesday, December 8, 2026.\" The release gives no time and mentions no conference call. Members had estimated 7 or 8 December since 12 November. Once the results are out, record what they say about the eBay stake, and delete this entry after that. Verified against GameStop's release of 4 December 2026 , read through a fetch tool · 2026-12-05",
+          "status": "verified",
+          "status_html": "<p><strong>Verified</strong> against <a href=\"https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Announces-Release-Date-for-Third-Quarter-Fiscal-2026-Results/default.aspx\" target=\"_blank\" rel=\"noopener noreferrer\">GameStop's release of 4 December 2026</a>, read through a fetch tool · 2026-12-05</p>",
+          "updated": "2026-12-05",
+          "sources": [
+            "investor.gamestop.com"
+          ],
+          "due": "2026-12-08",
+          "due_label": "\"Tuesday, December 8, 2026\", per GameStop"
+        },
+        {
           "headline": "<strong>After the August 2026 exchange, about $2.8 billion of GameStop's convertible notes remain outstanding.</strong>",
           "html": "<p><strong>After the August 2026 exchange, about $2.8 billion of GameStop's convertible notes remain outstanding.</strong> The sub often cites this figure as a cap on the share price, saying noteholders hedge by shorting near the conversion price. Under the amended exchange announced on 31 August 2026, &quot;approximately $1.4 billion&quot; of notes were exchanged for &quot;approximately 55.5 million shares&quot; and &quot;approximately $358.4 million in cash&quot;. That left &quot;approximately $1.1 billion of 2030 Notes and $1.7 billion of 2032 Notes&quot;. The release says noteholders may make &quot;purchases of Common Stock to close out short positions&quot;. The sub's conversion prices of about $28.91 to $29.85 were not checked here.</p>",
           "text": "After the August 2026 exchange, about $2.8 billion of GameStop's convertible notes remain outstanding. The sub often cites this figure as a cap on the share price, saying noteholders hedge by shorting near the conversion price. Under the amended exchange announced on 31 August 2026, \"approximately $1.4 billion\" of notes were exchanged for \"approximately 55.5 million shares\" and \"approximately $358.4 million in cash\". That left \"approximately $1.1 billion of 2030 Notes and $1.7 billion of 2032 Notes\". The release says noteholders may make \"purchases of Common Stock to close out short positions\". The sub's conversion prices of about $28.91 to $29.85 were not checked here. Verified for the exchange and remaining amounts, against the 31 August 2026 press release ; the hedging-cap reading is Single source · 2026-10-30",
@@ -3298,17 +3464,6 @@
           "sources": [
             "SEC filing"
           ],
-          "due": null,
-          "due_label": null
-        },
-        {
-          "headline": "<strong>Members expect third-quarter fiscal 2026 results around 7 or 8 December, but GameStop has not announced a date.</strong>",
-          "html": "<p><strong>Members expect third-quarter fiscal 2026 results around 7 or 8 December, but GameStop has not announced a date.</strong> On 12 November two commenters gave &quot;around Dec 7th&quot; and &quot;Dec 8th or so?&quot;. As of that day, neither EDGAR nor GameStop's investor news page carries a release-date announcement. On 15 November a post titled &quot;T minus 24 days until q3 earnings&quot; counted down to a date GameStop still had not announced, and a web search found only third-party estimates. On 18 November there was still no announcement. Third-party sites gave 7 or 8 December, and last year's date announcement came on 28 November 2025. Replace the estimate with the filed date once GameStop announces one.\nOn 22 November a web search again found no announcement; EDGAR and the investor news page could not be read that run. The same was true on 26 November. On 29 November EDGAR showed nothing after the 25 November 8-K, the investor news page was empty, and third-party sites gave 7 December (Earnings Whispers) and 8 December (Days.to). On 2 December EDGAR still showed nothing after the 25 November 8-K, the investor news page was still empty, and a web search found no announcement.</p>",
-          "text": "Members expect third-quarter fiscal 2026 results around 7 or 8 December, but GameStop has not announced a date. On 12 November two commenters gave \"around Dec 7th\" and \"Dec 8th or so?\". As of that day, neither EDGAR nor GameStop's investor news page carries a release-date announcement. On 15 November a post titled \"T minus 24 days until q3 earnings\" counted down to a date GameStop still had not announced, and a web search found only third-party estimates. On 18 November there was still no announcement. Third-party sites gave 7 or 8 December, and last year's date announcement came on 28 November 2025. Replace the estimate with the filed date once GameStop announces one. On 22 November a web search again found no announcement; EDGAR and the investor news page could not be read that run. The same was true on 26 November. On 29 November EDGAR showed nothing after the 25 November 8-K, the investor news page was empty, and third-party sites gave 7 December (Earnings Whispers) and 8 December (Days.to). On 2 December EDGAR still showed nothing after the 25 November 8-K, the investor news page was still empty, and a web search found no announcement. Unconfirmed · checked EDGAR's filing list, GameStop's investor news page and a web search on 18 and 29 November and 2 December; web search only on 22 and 26 November · 2026-12-02",
-          "status": "unconfirmed",
-          "status_html": "<p><strong>Unconfirmed</strong> · checked EDGAR's filing list, GameStop's investor news page and a web search on 18 and 29 November and 2 December; web search only on 22 and 26 November · 2026-12-02</p>",
-          "updated": "2026-12-02",
-          "sources": [],
           "due": null,
           "due_label": null
         }
@@ -3354,14 +3509,13 @@
       "items": [
         {
           "headline": "<strong>GameStop's unsolicited bid for eBay was rejected, and no agreement exists.</strong>",
-          "html": "<p><strong>GameStop's unsolicited bid for eBay was rejected, and no agreement exists.</strong> GameStop proposed $125 a share in cash and stock in May 2026, and eBay rejected it on 12 May. In a transcript GameStop filed on 16 July, Cohen says eBay called the offer &quot;neither credible nor attractive&quot; and adds &quot;we're coming for eBay one way or another&quot;. The sub often talks about the deal as if it were in progress.\nOn 21 October 2026 Reuters reported that eBay is cutting 9% of its workforce, from an internal memo CEO Jamie Iannone sent on the evening of 20 October; no headcount total was disclosed and the report follows roughly 800 cuts in February. The sub reads the cuts as eBay adopting Cohen's plan, and one commenter reads them the other way, as a defence that weakens the case for a takeover. GameStop has filed nothing about it.\nGameStop holds 43.39 million eBay shares, or 9.8%, according to a July 2026 Reuters report of a regulatory filing. On 6 November a commenter used that stake and a cost basis of $101.09 to estimate a third-quarter unrealised gain of &quot;$331 million&quot;; the arithmetic is theirs.</p>",
-          "text": "GameStop's unsolicited bid for eBay was rejected, and no agreement exists. GameStop proposed $125 a share in cash and stock in May 2026, and eBay rejected it on 12 May. In a transcript GameStop filed on 16 July, Cohen says eBay called the offer \"neither credible nor attractive\" and adds \"we're coming for eBay one way or another\". The sub often talks about the deal as if it were in progress. On 21 October 2026 Reuters reported that eBay is cutting 9% of its workforce, from an internal memo CEO Jamie Iannone sent on the evening of 20 October; no headcount total was disclosed and the report follows roughly 800 cuts in February. The sub reads the cuts as eBay adopting Cohen's plan, and one commenter reads them the other way, as a defence that weakens the case for a takeover. GameStop has filed nothing about it. GameStop holds 43.39 million eBay shares, or 9.8%, according to a July 2026 Reuters report of a regulatory filing. On 6 November a commenter used that stake and a cost basis of $101.09 to estimate a third-quarter unrealised gain of \"$331 million\"; the arithmetic is theirs. Verified as of the 16 July filing ( 425 ); the layoffs are Reported, from a Reuters account of an internal memo, not an eBay or GameStop announcement; the stake is Reported, from Reuters via a syndicated report , not checked against the filing · 2026-11-06",
+          "html": "<p><strong>GameStop's unsolicited bid for eBay was rejected, and no agreement exists.</strong> GameStop proposed $125 a share in cash and stock in May 2026, and eBay rejected it on 12 May. In a transcript GameStop filed on 16 July, Cohen says eBay called the offer &quot;neither credible nor attractive&quot; and adds &quot;we're coming for eBay one way or another&quot;. The sub often talks about the deal as if it were in progress.\nOn 21 October 2026 Reuters reported that eBay is cutting 9% of its workforce, from an internal memo CEO Jamie Iannone sent on the evening of 20 October; no headcount total was disclosed and the report follows roughly 800 cuts in February. The sub reads the cuts as eBay adopting Cohen's plan, and one commenter reads them the other way, as a defence that weakens the case for a takeover. GameStop has filed nothing about it.\nGameStop holds 43.39 million eBay shares, or 9.8%, according to a July 2026 Reuters report of a regulatory filing. On 6 November a commenter used that stake and a cost basis of $101.09 to estimate a third-quarter unrealised gain of &quot;$331 million&quot;; the arithmetic is theirs.\nOn 3 and 4 December GameStop filed Form 425s, also deemed filed under Rule 14a-12, documenting Cohen's and GameStop's posts on X about eBay halting GameStop's Game Informer vault auction. The 4 December filing states that GameStop &quot;directly beneficially owns 43,390,383 shares of common stock of eBay&quot; and repeats the non-binding $125-a-share proposal of 3 May. It announces no new terms, tender offer or proxy contest. By a Bloomberg story a commenter pasted, eBay removed the auction for a &quot;policy violation&quot; after bids reached $100 million; that story was not read.</p>",
+          "text": "GameStop's unsolicited bid for eBay was rejected, and no agreement exists. GameStop proposed $125 a share in cash and stock in May 2026, and eBay rejected it on 12 May. In a transcript GameStop filed on 16 July, Cohen says eBay called the offer \"neither credible nor attractive\" and adds \"we're coming for eBay one way or another\". The sub often talks about the deal as if it were in progress. On 21 October 2026 Reuters reported that eBay is cutting 9% of its workforce, from an internal memo CEO Jamie Iannone sent on the evening of 20 October; no headcount total was disclosed and the report follows roughly 800 cuts in February. The sub reads the cuts as eBay adopting Cohen's plan, and one commenter reads them the other way, as a defence that weakens the case for a takeover. GameStop has filed nothing about it. GameStop holds 43.39 million eBay shares, or 9.8%, according to a July 2026 Reuters report of a regulatory filing. On 6 November a commenter used that stake and a cost basis of $101.09 to estimate a third-quarter unrealised gain of \"$331 million\"; the arithmetic is theirs. On 3 and 4 December GameStop filed Form 425s, also deemed filed under Rule 14a-12, documenting Cohen's and GameStop's posts on X about eBay halting GameStop's Game Informer vault auction. The 4 December filing states that GameStop \"directly beneficially owns 43,390,383 shares of common stock of eBay\" and repeats the non-binding $125-a-share proposal of 3 May. It announces no new terms, tender offer or proxy contest. By a Bloomberg story a commenter pasted, eBay removed the auction for a \"policy violation\" after bids reached $100 million; that story was not read. Verified for the rejection and Cohen's remarks, against the 16 July filing ( 425 ), and for the 43,390,383-share stake and the December filings, against the 4 December 425 , upgraded from Reported; the layoffs are Reported, from a Reuters account of an internal memo; the auction removal is Reported, from a commenter's paste of a Bloomberg story · 2026-12-05",
           "status": "verified",
-          "status_html": "<p><strong>Verified</strong> as of the 16 July filing (<a href=\"https://www.sec.gov/Archives/edgar/data/1326380/000119312526307990/d158390d425.htm\" target=\"_blank\" rel=\"noopener noreferrer\">425</a>); the layoffs are Reported, from a Reuters account of an internal memo, not an eBay or GameStop announcement; the stake is Reported, from <a href=\"https://wdez.com/2026/07/17/gamestop-owns-nearly-10-of-ebay-sec-filing-shows/\" target=\"_blank\" rel=\"noopener noreferrer\">Reuters via a syndicated report</a>, not checked against the filing · 2026-11-06</p>",
-          "updated": "2026-11-06",
+          "status_html": "<p><strong>Verified</strong> for the rejection and Cohen's remarks, against the 16 July filing (<a href=\"https://www.sec.gov/Archives/edgar/data/1326380/000119312526307990/d158390d425.htm\" target=\"_blank\" rel=\"noopener noreferrer\">425</a>), and for the 43,390,383-share stake and the December filings, against <a href=\"https://www.sec.gov/Archives/edgar/data/1326380/000092189526003311/form42513177019_12042026.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the 4 December 425</a>, upgraded from Reported; the layoffs are Reported, from a Reuters account of an internal memo; the auction removal is Reported, from a commenter's paste of a Bloomberg story · 2026-12-05</p>",
+          "updated": "2026-12-05",
           "sources": [
-            "SEC filing",
-            "wdez.com"
+            "SEC filing"
           ],
           "due": null,
           "due_label": null
@@ -3433,11 +3587,11 @@
       "items": [
         {
           "headline": "<strong>A post at 1,428 points claims GameStop meets every S&amp;P 500 requirement except market cap, and that the next additions are announced around 4 December.</strong>",
-          "html": "<p><strong>A post at 1,428 points claims GameStop meets every S&amp;P 500 requirement except market cap, and that the next additions are announced around 4 December.</strong> The author gives the threshold as &quot;$22 billion&quot;; S&amp;P Dow Jones Indices' published figure is $22.7 billion of unadjusted market cap. The author and the top reply both note that the index committee decides and meeting the criteria does not guarantee inclusion. The claim to meet the other criteria was not checked.</p>",
-          "text": "A post at 1,428 points claims GameStop meets every S&P 500 requirement except market cap, and that the next additions are announced around 4 December. The author gives the threshold as \"$22 billion\"; S&P Dow Jones Indices' published figure is $22.7 billion of unadjusted market cap. The author and the top reply both note that the index committee decides and meeting the criteria does not guarantee inclusion. The claim to meet the other criteria was not checked. Single source for the claim and dates; the threshold is Verified against S&P DJI's July 2025 announcement · 2026-11-09",
+          "html": "<p><strong>A post at 1,428 points claims GameStop meets every S&amp;P 500 requirement except market cap, and that the next additions are announced around 4 December.</strong> The author gives the threshold as &quot;$22 billion&quot;; S&amp;P Dow Jones Indices' published figure is $22.7 billion of unadjusted market cap. The author and the top reply both note that the index committee decides and meeting the criteria does not guarantee inclusion. The claim to meet the other criteria was not checked.\nOn 5 December, after the posted date, a web search found no announcement of the December quarterly rebalance, and no post on hot mentioned it.</p>",
+          "text": "A post at 1,428 points claims GameStop meets every S&P 500 requirement except market cap, and that the next additions are announced around 4 December. The author gives the threshold as \"$22 billion\"; S&P Dow Jones Indices' published figure is $22.7 billion of unadjusted market cap. The author and the top reply both note that the index committee decides and meeting the criteria does not guarantee inclusion. The claim to meet the other criteria was not checked. On 5 December, after the posted date, a web search found no announcement of the December quarterly rebalance, and no post on hot mentioned it. Single source for the claim and dates; the December announcement is Unconfirmed as of 2026-12-05; the threshold is Verified against S&P DJI's July 2025 announcement · 2026-11-09",
           "status": "single-source",
-          "status_html": "<p>Single source for the claim and dates; the threshold is <strong>Verified</strong> against <a href=\"https://press.spglobal.com/2025-07-01-S-P-Dow-Jones-Indices-Announces-Update-to-S-P-Composite-1500-Market-Cap-Guidelines\" target=\"_blank\" rel=\"noopener noreferrer\">S&amp;P DJI's July 2025 announcement</a> · 2026-11-09</p>",
-          "updated": "2026-11-09",
+          "status_html": "<p>Single source for the claim and dates; the December announcement is <strong>Unconfirmed</strong> as of 2026-12-05; the threshold is <strong>Verified</strong> against <a href=\"https://press.spglobal.com/2025-07-01-S-P-Dow-Jones-Indices-Announces-Update-to-S-P-Composite-1500-Market-Cap-Guidelines\" target=\"_blank\" rel=\"noopener noreferrer\">S&amp;P DJI's July 2025 announcement</a> · 2026-11-09</p>",
+          "updated": "2026-12-05",
           "sources": [
             "press.spglobal.com"
           ],
